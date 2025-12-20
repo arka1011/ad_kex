@@ -4,7 +4,7 @@ extern "C" {
 #include "../include/ad_kex.h"
 }
 
-#include <sodium.h>
+#include "../../../prebuilt/libsodium/include/sodium.h"
 #include <errno.h>
 #include <cstring>
 
